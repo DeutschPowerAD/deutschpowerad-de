@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administration | Deutsch Power-AD</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Espace d’administration</h1>
+    <p>Deutsch Power-AD – Gestion des inscriptions</p>
+  </header>
+
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="inscription.html">Inscription</a>
+    <a href="admin.html" class="active">Administration</a>
+  </nav>
+
+  <section id="authSection" class="form-section">
+    <h2>Authentification requise</h2>
+    <p>Veuillez entrer le mot de passe administrateur :</p>
+    <input type="password" id="adminPassword" placeholder="Enter the password" required>
+    <button id="loginBtn" class="btn">Se connecter</button>
+    <p id="authError" style="color:red;display:none;">❌ Mot de passe incorrect</p>
+  </section>
+
+  <section id="adminSection" class="form-section" style="display:none;">
+    <h2>Inscriptions enregistrées</h2>
+
+    <table id="inscriptionsTable">
+      <thead>
+        <tr>
+          <th>Nom complet</th>
+          <th>Email</th>
+          <th>Téléphone</th>
+          <th>Niveau</th>
+          <th>Message</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="admin-buttons">
+      <button id="clearData" class="btn">🗑️ Effacer</button>
+      <button id="exportCSV" class="btn">📄 Exporter CSV</button>
+      <button id="exportPDF" class="btn">🧾 Exporter PDF</button>
+      <button id="logoutBtn" class="btn">🚪 Déconnexion</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Deutsch Power-AD – Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

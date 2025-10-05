@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription en ligne | Deutsch Power-AD</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Inscription en ligne</h1>
+    <p>Deutsch Power-AD – Cours de langue & Préparatoire Goethe, ÖSD</p>
+  </header>
+
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="inscription.html" class="active">Inscription</a>
+    <a href="admin.html">Administration</a>
+  </nav>
+
+  <section class="form-section">
+    <h2>Formulaire d’inscription</h2>
+    <form id="inscriptionForm">
+      <input type="text" id="nom" placeholder="Nom complet" required>
+      <input type="email" id="email" placeholder="Adresse e-mail" required>
+      <input type="tel" id="telephone" placeholder="Numéro WhatsApp" required>
+      <select id="niveau" required>
+        <option value="">-- Choisissez votre niveau actuel --</option>
+        <option value="A1">A1</option>
+        <option value="A2">A2</option>
+        <option value="B1">B1</option>
+        <option value="B2">B2</option>
+      </select>
+      <textarea id="message" placeholder="Message (optionnel)"></textarea>
+      <button type="submit" class="btn">S’inscrire</button>
+    </form>
+  </section>
+
+  <label for="niveau">Niveau estimé (automatique)</label>
+<input type="text" id="niveau" name="niveau" readonly>
+
+
+  <footer>
+    <p>© 2025 Deutsch Power-AD – Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
